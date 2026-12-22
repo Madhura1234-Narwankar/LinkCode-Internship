@@ -1,0 +1,21 @@
+#Card1{
+    height:350;
+    width:50;
+    border:3px solid black;
+    margin:50px;
+    display: inline-block;
+}
+#Card2{
+    height:350;
+    width:50;
+    border:3px solid black;
+    margin: 50px;
+    display: inline-block;
+}
+#Card3{
+    height:350;
+    width:50;
+    border:3px solid black;
+    margin: 50px;
+    display: inline-block;
+}
