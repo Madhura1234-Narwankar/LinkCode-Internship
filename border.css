@@ -1,0 +1,109 @@
+#div1{
+    height: 200px;
+    width: 250px;
+    border-top: 3px solid red;
+    border-bottom: 3px solid green;
+    border-left: 3px solid blue;
+    border-right: 3px solid yellow;
+    border-radius: 30px 30px 30px 30px;
+    margin: 20px;
+    display: inline-block;
+}
+
+#div2{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:30px 30px 30px 30px;
+    margin: 20px;
+    display: inline-block;
+}
+#div3{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:40px 40px 40px 40px;
+    margin: 20px;
+    display: inline-block;
+}
+#div4{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:40px 40px 40px 40px;
+    margin: 20px;
+    display: inline-block;
+}
+#div5{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:50px 120px 5px 5px ;
+    margin: 20px;
+    display: inline-block;
+}
+#div6{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-bottom: 20px solid green;
+    border-left: 30px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:40px 100px 20px 120px;
+    margin: 20px;
+    display: inline-block;
+}
+#div7{
+    height:200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:50%;
+    margin: 20px;
+    display: inline-block;
+}
+#div8{
+    height: 200px;
+    width: 250px;
+    border-top: 5px solid red;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-right: 5px solid yellow;
+    border-radius:150px 150px 1px 1px;
+    margin: 20px;
+    display: inline-block;
+}
+#div9{
+    height: 200px;
+    width: 250px;
+    border-top: 50px solid red;
+    border-bottom: 50px solid green;
+    border-left: 50px solid blue;
+    border-right: 50px solid yellow;
+    border-radius:40px 40px 40px 40px;
+    margin: 20px;
+    display: inline-block;
+}
+#div10{
+    height: 200px;
+    width: 250px;
+    border-top: 100px solid red;
+    border-bottom: 100px solid green;
+    border-left: 100px solid blue;
+    border-right: 100px solid yellow;
+    border-radius:100px 100px 100px 100px;
+    margin: 20px;
+    display: inline-block;
+}
