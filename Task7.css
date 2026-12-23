@@ -1,0 +1,40 @@
+#Box1{
+   height : 470px;
+   width: 470px;
+   margin:85px;
+   border: 20px solid white;
+   border-radius: 90px;
+   background: linear-gradient(45deg,rgb(242, 227, 13),rgb(234, 154, 7) ,rgb(201, 8, 40),rgb(8, 79, 171),rgb(17, 17, 94));
+    
+}
+#Box2{
+   height : 315px;
+   width: 309px;
+   margin-top:61px;
+   margin-bottom:198px;
+   margin-left: 64px;
+   margin-right: 91px;
+   border: 20px solid white;
+   border-radius: 90px;
+}
+#Box3{
+   height : 38px;
+   width: 39px;
+   background-color: white;
+   margin-top:19px;
+   margin-left: 214px;
+  
+   border: 10px solid white;
+   border-radius: 50px;
+    
+}
+#Box4{
+   height : 150px;
+   width: 150px;
+   margin-left: 53px;
+   margin-top: 1px;
+    margin: bottom 100px;
+   border: 20px solid white;
+   border-radius: 50%;
+    
+}
