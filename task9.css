@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+}
+.box{
+    height: 300px;
+    width: 300px;
+    border: 1px solid white;
+    display: inline-block;
+    background-color: black;
+}
+#box1, #box3 ,#box5 ,#box7 ,#box9{
+    background-image:url("girl1.jpg");
+    background-size: cover;
+     position: relative;
+    top: 300px;
+}
+#box2, #box4 ,#box6,#box8 {
+    background-image:url("cat.jpg");
+    background-size: cover;
+     position: relative;
+}
+#box10, #box12 ,#box14 ,#box16 ,#box18{
+    background-image:url("girl1.jpg");
+    background-size: cover;
+     position: relative;
+    top: 600px;
+}
+#box11, #box13,#box15,#box17 {
+    background-image:url("cat.jpg");
+    background-size: cover;
+     position: relative;
+     top: 300px;
+}
