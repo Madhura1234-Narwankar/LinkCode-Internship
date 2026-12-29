@@ -1,0 +1,115 @@
+body{
+    background-color: black;
+}
+#box1{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: 300px;
+    margin-left: 650px;
+    background-color: yellow;
+
+}
+#box2{
+    height: 30px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: 110px;
+    margin-left: 133px;
+    background-color: rgb(90, 2, 2);
+    position: relative;
+    animation: ring3 infinite 1s;
+}
+#box3{
+    height: 50px;
+    width: 30px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: -128px;
+    margin-left: 80px;
+    background-color: white;
+
+}
+#box6{
+    height: 12px;
+    width: 12px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: 17px;
+    margin-left:-112px;
+    background-color: black;
+    position: relative;
+    animation: ring2 infinite 1s;
+
+}
+#box4{
+    height: 50px;
+    width: 30px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: -54px;
+    margin-left: 201px;
+    background-color : white;
+
+}
+
+#box5{
+    height: 12px;
+    width: 12px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: 16px;
+    margin-left: 131px;
+    background-color: black;
+
+}
+
+#box7{
+    height: 4px;
+    width: 60px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: 86px;
+    margin-left: 65px;
+    background-color: rgb(90, 2, 2);
+    position: relative;
+    animation: ring infinite 1s;
+
+}
+#box8{
+    height: 4px;
+    width: 60px;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-top: -5px;
+    margin-left: 188px;
+    background-color: rgb(90, 2, 2);
+    position: relative;
+    animation: ring1 infinite 1s;
+}
+@keyframes ring{
+    0%{
+        bottom: 15px;
+    }
+}
+@keyframes ring1{
+    0%{
+        bottom: 15px;
+    }
+}
+@keyframes ring2 {
+     0%{
+        left: 5px;
+        right: 5px; 
+    }
+    
+}
+@keyframes ring3 {
+
+    0%{
+        height: 50px;
+     transform: scaleY();   
+    }
+}

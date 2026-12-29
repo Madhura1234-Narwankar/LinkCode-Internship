@@ -1,0 +1,213 @@
+
+body {
+margin: 0;
+background-image: url("galaxy-wallpaper-warm-colors.jpg");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+color: white;
+font-family: Arial;
+text-align: center;
+}
+
+h1 {
+margin-top: 20px;
+font-size: 35px;
+}
+
+.subtitle {
+color: lightblue;
+font-size: 18px;
+}
+
+.solar-system {
+position: relative;
+width: 850px;
+height: 600px;
+margin: 30px auto;
+transform: rotateX(55deg) rotateY(-10deg) rotate(-25deg);
+}
+
+.sun {
+height: 65px;
+width: 65px;
+background-color: orange;
+border-radius: 50%;
+position: absolute;
+top: 267px;
+left: 392px;
+box-shadow: 0 0 30px yellow;
+font-size: 45px;
+}
+
+.orbit {
+position: absolute;
+top: 50%;
+left: 50%;
+border: 1px solid white;
+border-radius: 50%;
+animation: rotate linear infinite;
+}
+
+.planet {
+position: absolute;
+top: -8px;
+left: 50%;
+border-radius: 50%;
+}
+
+.orbit1 {
+height: 75px;
+width: 120px;
+margin: -37px -60px;
+animation-duration: 4s;
+}
+
+.orbit2 {
+height: 120px;
+width: 190px;
+margin: -60px -95px;
+animation-duration: 7s;
+}
+
+.orbit3 {
+height: 165px;
+width: 270px;
+margin: -82px -135px;
+animation-duration: 10s;
+}
+
+.orbit4 {
+height: 215px;
+width: 350px;
+margin: -107px -175px;
+animation-duration: 15s;
+}
+
+.orbit5 {
+height: 280px;
+width: 440px;
+margin: -140px -220px;
+animation-duration: 22s;
+}
+
+.orbit6 {
+height: 340px;
+width: 530px;
+margin: -170px -265px;
+animation-duration: 28s;
+}
+
+.orbit7 {
+height: 400px;
+width: 640px;
+margin: -200px -320px;
+animation-duration: 35s;
+}
+
+.orbit8 {
+height: 460px;
+width: 780px;
+margin: -230px -390px;
+animation-duration: 42s;
+}
+
+.mercury {
+height: 12px;
+width: 12px;
+background-color: gray;
+}
+
+.venus {
+height: 18px;
+width: 18px;
+background-color: orange;
+}
+
+.earth {
+height: 22px;
+width: 22px;
+background-color: dodgerblue;
+}
+
+.mars {
+height: 17px;
+width: 17px;
+background-color: red;
+}
+
+.jupiter {
+height: 38px;
+width: 38px;
+background-color: burlywood;
+}
+
+.saturn {
+height: 32px;
+width: 32px;
+background-color: goldenrod;
+}
+
+.ring {
+height: 12px;
+width: 55px;
+border: 3px solid wheat;
+border-radius: 50%;
+position: absolute;
+top: 8px;
+left: -15px;
+}
+
+.uranus {
+height: 25px;
+width: 25px;
+background-color: lightblue;
+}
+
+.neptune {
+height: 25px;
+width: 25px;
+background-color: blue;
+}
+
+.moon-orbit {
+height: 40px;
+width: 40px;
+position: absolute;
+top: -9px;
+left: -9px;
+animation: rotate 2s linear infinite;
+}
+
+.moon {
+height: 7px;
+width: 7px;
+background-color: white;
+border-radius: 50%;
+position: absolute;
+top: 0;
+left: 50%;
+}
+
+@keyframes rotate {
+from {
+transform: rotate(0deg);
+}
+to {
+transform: rotate(360deg);
+}
+}
+
+.names {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+padding: 20px;
+}
+
+.names div {
+background-color: rgba(255,255,255,0.2);
+padding: 10px;
+border-radius: 10px;
+}

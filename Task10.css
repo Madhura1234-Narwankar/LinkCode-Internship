@@ -1,0 +1,85 @@
+
+body {
+    background-color: black;
+    margin: 0;
+    font-family: Arial;
+}
+
+#box1 {
+    height: 620px;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url("./netflix1.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#box2 {
+    height: 90px;
+    margin: 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#box3 {
+    width: 75%;
+}
+
+#box3 h1 {
+    color: red;
+    font-size: 38px;
+    margin: 0;
+    font-weight: bold;
+}
+
+#box4 button {
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 10px 20px;
+}
+
+#box5 button {
+    margin-left: 15px;
+}
+
+#box6 {
+    text-align: center;
+    color: white;
+    margin: 130px auto;
+    padding: 10px;
+}
+
+#box6 h2 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+#box6 h3 {
+    font-size: 23px;
+}
+
+#box6 p {
+    font-size: 17px;
+}
+
+#box6 input {
+    height: 45px;
+    width: 300px;
+    background-color: rgba(0,0,0,0.6);
+    border: 1px solid white;
+    border-radius: 4px;
+    color: white;
+    padding-left: 12px;
+    font-size: 16px;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 13px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
