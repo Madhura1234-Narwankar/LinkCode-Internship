@@ -1,0 +1,85 @@
+
+* {
+    margin-top: 0px;
+}
+
+.main {
+    height: 850px;
+    width: 100%;
+    background: linear-gradient(to bottom right, rgb(32, 130, 75), rgb(26, 169, 73), rgb(73, 216, 145), rgb(61, 148, 88));
+}
+
+#tittle {
+    display: flex;
+    justify-content: center;
+    font-style: unset;
+    font-size: 135px;
+    color: rgb(6, 31, 6);
+    text-shadow: 2px 3px 4px white;
+    margin-bottom: 0px;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+.card {
+    margin-left: 35px;
+    margin-top: 20px;
+    height: 20px;
+    width: 50px;
+    display: inline-block;
+    justify-content: center;
+    justify-content: space-between;
+    box-shadow: 1px 1px 1px 1px rgb(63, 60, 60);
+    border-radius: 20px;
+    background-color: rgb(154, 235, 154);
+
+    text-align: center;
+    line-height: 200px;
+    font-size: 25px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+#card1, #card2, #card3, #card4, #card5, #card6 {
+    height: 200px;
+    width: 400px;
+    border: 1px solid white;
+}
+
+#card1:hover {
+    box-shadow: 4px 4px 4px 4px black;
+}
+
+#card2:hover {
+    transform: translateY(-15px);
+}
+
+#card3:hover {
+    transform: rotate(25deg);
+}
+
+#card4:hover {
+    transform: scale(0.9);
+}
+
+#card5:hover {
+    transform: scale(1.1);
+}
+
+#card6:hover {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.2);
+    }
+}
+.card p {
+    font-size: 18px;
+    line-height: normal;
+    margin-top: -50px;
+    color: darkgreen;
+}

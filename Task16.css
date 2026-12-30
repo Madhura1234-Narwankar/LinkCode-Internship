@@ -1,0 +1,100 @@
+
+nav{
+    height: 100px;
+    width: 100%;
+    border: none;
+    border-radius: 40px 40px 40px 40px;
+    box-shadow: 2px 6px 12px grey ;
+    background-image: linear-gradient(to right, rgb(242, 242, 235),rgba(119, 108, 108, 0.508));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+ul{
+    width: 1000px;
+    list-style: none;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+}
+.box1{
+font-size: 30px;
+margin-left:-50px;
+font-weight: 600;
+}
+.box2{
+    margin-top: 60px;
+font-size: 17px;
+margin-left: -250px;
+color: grey;
+}
+h1 img{
+    margin-left:150px;
+    margin-top: 10px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: cover;
+}
+.Parent{
+    height:78vh;
+    width: 98vw;
+    border: none;
+display: grid;
+gap: 15px;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+grid-template-rows: 2fr 1fr ;
+margin-top:40px;
+}
+.grid{
+    border: none;
+}
+.grid1 {
+    grid-column: 1/3;
+    grid-row: 1/3;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(Shop.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.grid2 {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(women.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.grid3 {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(men1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.grid4 {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(kids.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.grid5 {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(accesories.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.grid h2 {
+    margin-bottom: 5px;
+}
+
+.grid p {
+    font-size: 17px;
+    font-style: italic;
+}
